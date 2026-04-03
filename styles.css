@@ -1,0 +1,267 @@
+/* styles.css */
+
+/* 1. Global Reset and Base Styles */
+:root {
+    --primary-color: #6a0572; /* Deep Plum/Crochet Yarn Color */
+    --secondary-color: #fcefee; /* Light Cream/Off-White Background */
+    --accent-color: #ff8c42; /* Bright Coral/Highlight Color */
+    --text-color: #333333;
+    --font-stack: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-stack);
+    line-height: 1.6;
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+/* 2. Header and Navigation */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo h1 {
+    font-size: 1.8em;
+    letter-spacing: 2px;
+}
+.fheith-font {
+    font-family: 'Dancing Script', cursive; /* Use the font you linked */
+    font-size: 1.5em; /* Make it slightly larger than HOOKED BY */
+    font-weight: normal; 
+    color: var(--accent-color); 
+    display: inline-block; 
+    transform: translateY(5px); 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-bottom: 2px solid transparent; /* For hover effect */
+}
+
+nav a:hover {
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--accent-color);
+}
+
+/* 3. Main Content Sections */
+main {
+    padding: 20px 5%;
+}
+
+.hero-section {
+    background-color: white;
+    text-align: center;
+    padding: 80px 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.hero-section h2 {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.cta-button:hover {
+    background-color: #ff6f26; /* Slightly darker coral */
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), var(--primary-color), rgba(0, 0, 0, 0));
+    margin: 40px 0;
+}
+
+/* 4. Product Listing */
+.product-listing h3 {
+    text-align: center;
+    font-size: 2em;
+    color: var(--primary-color);
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Responsive grid */
+    gap: 30px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h4 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.product-card .display-note {
+    font-weight: 600;
+    color: #333;
+    font-size: 0.95em;
+    margin-bottom: 10px;
+}
+
+.product-card .description {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.add-to-cart {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #530458; /* Darker plum */
+}
+
+/* 5. Contact Info */
+.contact-info {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.contact-info h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* 6. Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+footer p:first-child {
+    margin-bottom: 5px;
+}
+
+/* 7. Media Query for Mobile Responsiveness */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    nav a {
+        display: block;
+        padding: 5px 0;
+    }
+
+    .hero-section {
+        padding: 50px 10px;
+    }
+
+    .hero-section h2 {
+        font-size: 2em;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr; /* Stack products vertically on small screens */
+    }
+}
+/* Add this to your styles.css */
+
+.whatsapp-cta {
+    /* Uses the same style as the main CTA button, but overrides color */
+    display: inline-block; /* Essential for padding to work */
+    background-color: #25D366; /* Official WhatsApp Green */
+    color: white !important;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.whatsapp-cta:hover {
+    background-color: #128C7E; /* Darker green on hover */
+}
